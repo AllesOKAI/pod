@@ -10,6 +10,10 @@ const SHOW_NOTES =
   'In this episode we talk about publishing a podcast from your own website, ' +
   'without a separate podcast host.';
 
+// The feed leads content:encoded with the custom excerpt, so the intro
+// paragraph card must not repeat the excerpt text verbatim.
+const INTRO = 'We publish new episodes every week — follow the show so you never miss one.';
+
 function markers({ audio, episode, duration, chapters = [] }) {
   return [
     `<!-- pod:audio=${audio} -->`,
@@ -61,7 +65,7 @@ export default {
         excerpt: SHOW_NOTES,
         cards: [
           cards.audio({ ...media.audio, title: episode.title }),
-          cards.paragraph(SHOW_NOTES),
+          cards.paragraph(INTRO),
           cards.heading('Show notes'),
           cards.list(['Ghost as a podcast host', 'Apple Podcasts and Spotify', 'Chapters']),
         ],
