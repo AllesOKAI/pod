@@ -129,7 +129,7 @@ All settings live in **Ghost admin → Design → Site-wide** once Pod is active
 | `podcast_funding_url`       | Where listeners can support the show. Leave empty to fall back to Ghost's built-in tipjar (Portal → Support) when donations are enabled in your Ghost admin. |
 | `podcast_value_type`        | `lightning` enables Value 4 Value payments. `none` disables the tag. |
 | `podcast_value_address`     | Lightning node pubkey. Required for the `<podcast:value>` tag. |
-| `podcast_nostr_npub`        | Nostr npub of the show (starts with `npub1…`). Renders as `<podcast:txt purpose="nostr">` in the feed and adds a "Nostr" link to a footer Social column. |
+| `podcast_nostr_npub`        | Nostr npub of the show (starts with `npub1…`). Renders as `<podcast:txt purpose="nostr">` in the feed. |
 | `show_post_cta`             | Whether to render the "Keep Listening" CTA card at the end of each episode. |
 | `post_cta_heading`          | Heading for the CTA card. |
 

@@ -37,15 +37,9 @@
 </a>
 {{/if}}
 
-{{!-- Fountain + Hopp: pinned show URLs for this publication. Neither
-    derives cleanly from the feed URL (Fountain keys on the show ID, Hopp
-    takes the full feed URL as a query parameter), so both are hard-coded
-    here — swap them when reusing the theme elsewhere. --}}
-<a href="https://fountain.fm/show/cOTlUC47BR9JLBpYtrku"
-    class="pill {{#match surface "!=" "light"}}pill--platform{{/match}}" target="_blank" rel="noopener">
-    <span>Fountain</span><span class="pill__arrow" aria-hidden="true">↗</span>
-</a>
-
+{{!-- Hopp: pinned show URL for this publication — it takes the full feed
+    URL as a query parameter, so it is hard-coded here. Swap it when reusing
+    the theme elsewhere. --}}
 <a href="https://www.sovereigncast.space/open?feed=https%3A%2F%2Fwww.allesokai.de%2Fpodcast%2Frss%2F"
     class="pill {{#match surface "!=" "light"}}pill--platform{{/match}}" target="_blank" rel="noopener">
     <span>Hopp</span><span class="pill__arrow" aria-hidden="true">↗</span>
