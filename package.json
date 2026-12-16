@@ -153,6 +153,12 @@
         "group": "homepage",
         "description": "Lightning node pubkey (starts with 02… or 03…). Required for <podcast:value>."
       },
+      "podcast_nostr_npub": {
+        "type": "text",
+        "default": "",
+        "group": "homepage",
+        "description": "PC2.0 <podcast:txt purpose=\"nostr\">. Nostr npub of the show. Also adds a Nostr link to the footer."
+      },
       "subscribe_apple_url": {
         "type": "text",
         "default": "",

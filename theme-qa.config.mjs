@@ -33,6 +33,7 @@ export default {
       itunes_owner_name: 'Theme QA',
       itunes_owner_email: 'podcast@example.com',
       podcast_guid: 'c2f1a7e0-6a0b-5d7e-9c3b-2f4f6e8a1b2c',
+      podcast_nostr_npub: 'npub15lv86gtz2hv8ggvpd33nmq5hwgjp85nuv3he483fzevsmun7jmgq4zkjqy',
       subscribe_apple_url: 'https://podcasts.apple.com/podcast/id0000000000',
       subscribe_spotify_url: 'https://open.spotify.com/show/0000000000000000000000',
     });

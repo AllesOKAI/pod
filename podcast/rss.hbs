@@ -39,6 +39,12 @@
             the `podcast_guid` custom setting. --}}
         {{#if @custom.podcast_guid}}<podcast:guid>{{@custom.podcast_guid}}</podcast:guid>{{/if}}
         <podcast:medium>podcast</podcast:medium>
+        {{!-- Nostr identity: Podcastindex-based apps read
+            <podcast:txt purpose="nostr"> to verify and link a show's npub.
+            The same setting drives the footer's Social column. --}}
+        {{#if @custom.podcast_nostr_npub}}
+            <podcast:txt purpose="nostr">{{@custom.podcast_nostr_npub}}</podcast:txt>
+        {{/if}}
         {{#match @custom.podcast_locked "!=" "no"}}
             {{#if @custom.podcast_locked}}
                 <podcast:locked{{#if @custom.itunes_owner_email}} owner="{{@custom.itunes_owner_email}}"{{/if}}>{{@custom.podcast_locked}}</podcast:locked>

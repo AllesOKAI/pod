@@ -129,6 +129,9 @@ test('the podcast feed lists every episode with a playable enclosure', async ({
   const numbers = items.map((item) => Number(item.match(/<itunes:episode>(\d+)</)?.[1]));
   expect(numbers.sort((a, b) => a - b)).toEqual(items.map((_, index) => index + 1));
   expect(xml).toContain('<itunes:author>Theme QA</itunes:author>');
+  expect(xml).toContain(
+    '<podcast:txt purpose="nostr">npub15lv86gtz2hv8ggvpd33nmq5hwgjp85nuv3he483fzevsmun7jmgq4zkjqy</podcast:txt>',
+  );
 });
 
 test('show notes in the feed only use markup podcast apps support', async ({
