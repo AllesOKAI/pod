@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.3
+
+### Patch Changes
+
+- 8f49a47: Added a Nostr npub custom setting. When set, it renders as `<podcast:txt purpose="nostr">` inside the feed's channel, so Podcastindex-based apps can verify and link the show's npub.
+
+  The footer's Listen column gained a Hopp link, "All subscribe options →" was renamed to "Weitere Apps →", the homepage subscribe band dropped its Fountain pill (Fountain stays on /subscribe/), and the full grid now lists Hopp before Fountain.
+
 ## 1.1.2
 
 ### Patch Changes
